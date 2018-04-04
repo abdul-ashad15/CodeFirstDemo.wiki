@@ -1,1 +1,1 @@
-# This a Demo Project for Learning GitHub.
+# This is a Demo Project for Learning GitHub.
